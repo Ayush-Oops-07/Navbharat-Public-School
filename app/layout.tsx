@@ -3,8 +3,8 @@ import "./globals.css";
 import { school } from "@/lib/data/school";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
-
-const siteUrl = "https://www.navbharatpublicschool.in";
+import { Analytics } from "@vercel/analytics/next";
+const siteUrl = "https://www.navbharatpublicschool.info";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -109,6 +109,7 @@ export default function RootLayout({
         {children}
         <WhatsAppButton />
         <GoogleAnalytics />
+        <Analytics />
       </body>
     </html>
   );
